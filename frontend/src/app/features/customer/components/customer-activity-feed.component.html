@@ -1,0 +1,73 @@
+<article class="shell-card">
+  <div class="section-heading">
+    <div>
+      <span class="eyebrow">{{ 'customer.activity.kicker' | translate }}</span>
+      <h2>{{ 'customer.activity.title' | translate }}</h2>
+      <p class="subtle">{{ 'customer.activity.subtitle' | translate }}</p>
+    </div>
+    <button class="ghost-button" type="button" (click)="reload()" [disabled]="loading">
+      {{ (loading ? 'common.loading' : 'common.reload') | translate }}
+    </button>
+  </div>
+
+  <p class="feedback error" *ngIf="error">{{ error }}</p>
+
+  <form [formGroup]="filterForm" class="form-grid three-up activity-filter" (ngSubmit)="$event.preventDefault()">
+    <label>
+      {{ 'customer.activity.filters.action' | translate }}
+      <input type="text" formControlName="action" (input)="onFilterChange()" [placeholder]="'customer.activity.filters.actionPlaceholder' | translate">
+    </label>
+    <label>
+      {{ 'customer.activity.filters.fromDate' | translate }}
+      <input type="date" formControlName="fromDate" (change)="onFilterChange()">
+    </label>
+    <label>
+      {{ 'customer.activity.filters.toDate' | translate }}
+      <input type="date" formControlName="toDate" (change)="onFilterChange()">
+    </label>
+    <div class="inline-actions span-3">
+      <button class="ghost-button" type="button" (click)="resetFilters()">{{ 'customer.activity.filters.clear' | translate }}</button>
+      <span class="subtle">{{ 'customer.activity.filters.resultCount' | translate:{ count: filteredActivities.length } }}</span>
+    </div>
+  </form>
+
+  <p class="feedback error" *ngIf="filterError">{{ filterError }}</p>
+
+  <div class="info-list" *ngIf="loading">
+    <div class="skeleton-row"></div>
+    <div class="skeleton-row"></div>
+    <div class="skeleton-row"></div>
+  </div>
+
+  <div class="table-wrap activity-table" *ngIf="!loading && !filterError && filteredActivities.length; else emptyActivities">
+    <table>
+      <thead>
+        <tr>
+          <th>{{ 'customer.activity.table.action' | translate }}</th>
+          <th>{{ 'customer.activity.table.actor' | translate }}</th>
+          <th>{{ 'customer.activity.table.ip' | translate }}</th>
+          <th>{{ 'customer.activity.table.device' | translate }}</th>
+          <th>{{ 'customer.activity.table.time' | translate }}</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let activity of filteredActivities; trackBy: trackByActivityId">
+          <td>
+            <span class="status-chip">{{ activityLabel(activity.action) }}</span>
+          </td>
+          <td>{{ activity.actorEmail || ('common.system' | translate) }}</td>
+          <td>{{ activity.ipAddress || ('common.notAvailable' | translate) }}</td>
+          <td>{{ activity.deviceInfo || ('common.notAvailable' | translate) }}</td>
+          <td>{{ activity.createdAt | date:'medium' }}</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <ng-template #emptyActivities>
+    <div class="empty-state compact-empty-state" *ngIf="!error && !filterError">
+      <strong>{{ (activities.length ? 'customer.activity.empty.filteredTitle' : 'customer.activity.empty.title') | translate }}</strong>
+      <p class="subtle">{{ (activities.length ? 'customer.activity.empty.filteredSubtitle' : 'customer.activity.empty.subtitle') | translate }}</p>
+    </div>
+  </ng-template>
+</article>

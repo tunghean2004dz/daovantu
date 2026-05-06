@@ -1,0 +1,1001 @@
+﻿{
+  "common": {
+    "loading": "Äang táº£i...",
+    "saving": "Äang lÆ°u...",
+    "reload": "Táº£i láº¡i",
+    "select": "Chá»n",
+    "cancel": "Há»§y",
+    "confirm": "XÃ¡c nháº­n",
+    "edit": "Sá»­a",
+    "delete": "XÃ³a",
+    "yes": "CÃ³",
+    "no": "KhÃ´ng",
+    "system": "Há»‡ thá»‘ng",
+    "notAvailable": "N/A"
+  },
+  "nav": {
+    "overview": "Tá»•ng quan",
+    "trips": "Chuyáº¿n Ä‘i",
+    "customers": "KhÃ¡ch hÃ ng",
+    "account": "TÃ i khoáº£n",
+    "support": "Gá»i Admin",
+    "admin": "Quáº£n trá»‹",
+    "login": "ÄÄƒng nháº­p"
+  },
+  "app": {
+    "brand": {
+      "subtitle": "Ná»n táº£ng Ä‘iá»u hÃ nh du lá»‹ch"
+    },
+    "nav": {
+      "toggle": "Má»Ÿ/Ä‘Ã³ng Ä‘iá»u hÆ°á»›ng"
+    },
+    "sidebar": {
+      "workspace": "KhÃ´ng gian lÃ m viá»‡c",
+      "statusActive": "Workspace Ä‘ang hoáº¡t Ä‘á»™ng",
+      "statusGuest": "Cháº¿ Ä‘á»™ khÃ¡ch",
+      "cardTitle": "Má»™t nÆ¡i cho chuyáº¿n Ä‘i, khÃ¡ch hÃ ng vÃ  váº­n hÃ nh.",
+      "cardDescription": "Giao diá»‡n rÃµ rÃ ng hÆ¡n, phÃ¢n cáº¥p tá»‘t hÆ¡n vÃ  dá»… quÃ©t thÃ´ng tin hÆ¡n.",
+      "expand": "Má»Ÿ rá»™ng thanh bÃªn",
+      "collapse": "Thu gá»n thanh bÃªn"
+    },
+    "header": {
+      "apiDocs": "TÃ i liá»‡u API"
+    },
+    "theme": {
+      "switchLight": "Chuyá»ƒn sang giao diá»‡n sÃ¡ng",
+      "switchDark": "Chuyá»ƒn sang giao diá»‡n tá»‘i",
+      "switchLightMode": "Chuyá»ƒn sang cháº¿ Ä‘á»™ sÃ¡ng",
+      "switchDarkMode": "Chuyá»ƒn sang cháº¿ Ä‘á»™ tá»‘i"
+    },
+    "page": {
+      "home": {
+        "kicker": "Trung tÃ¢m Ä‘iá»u khiá»ƒn",
+        "title": "Báº£ng Ä‘iá»u khiá»ƒn tá»•ng quan",
+        "description": "TÃ³m táº¯t nhanh tÃ¬nh tráº¡ng há»‡ thá»‘ng, nhÃ  cung cáº¥p, Ä‘iá»ƒm Ä‘i vÃ  hoáº¡t Ä‘á»™ng chuyáº¿n Ä‘i."
+      },
+      "trip": {
+        "kicker": "Tra cá»©u kho chuyáº¿n",
+        "title": "KhÃ¡m phÃ¡ chuyáº¿n Ä‘i",
+        "description": "TÃ¬m chuyáº¿n, theo dÃµi thay Ä‘á»•i realtime vÃ  náº¯m tráº¡ng thÃ¡i váº­n hÃ nh."
+      },
+      "customer": {
+        "kicker": "KhÃ´ng gian khÃ¡ch hÃ ng",
+        "title": "Há»“ sÆ¡ khÃ¡ch hÃ ng",
+        "description": "Theo dÃµi há»“ sÆ¡, giáº¥y tá», hÃ nh khÃ¡ch vÃ  lá»‹ch sá»­ thao tÃ¡c."
+      },
+      "account": {
+        "kicker": "Thiáº¿t láº­p cÃ¡ nhÃ¢n",
+        "title": "Trung tÃ¢m tÃ i khoáº£n",
+        "description": "Cáº­p nháº­t há»“ sÆ¡, báº£o máº­t vÃ  thÃ´ng tin phiÃªn Ä‘Äƒng nháº­p."
+      },
+      "support": {
+        "kicker": "KÃªnh há»— trá»£",
+        "title": "Gá»i admin",
+        "description": "Gá»­i yÃªu cáº§u há»— trá»£ trá»±c tiáº¿p Ä‘áº¿n admin tá»« mÃ n hÃ¬nh riÃªng."
+      },
+      "admin": {
+        "kicker": "Äiá»u hÃ nh há»‡ thá»‘ng",
+        "title": "Báº£ng quáº£n trá»‹",
+        "description": "Quáº£n lÃ½ role, provider, location vÃ  kho chuyáº¿n trong má»™t mÃ n hÃ¬nh."
+      }
+    },
+    "user": {
+      "guestName": "KhÃ¡ch",
+      "guestTitle": "KhÃ´ng gian khÃ¡ch",
+      "guestSubtitle": "Äang báº­t truy cáº­p cÃ´ng khai",
+      "accountSettings": "CÃ i Ä‘áº·t tÃ i khoáº£n",
+      "callAdmin": "Gá»i admin",
+      "adminConsole": "Báº£ng quáº£n trá»‹"
+    }
+  },
+  "auth": {
+    "common": {
+      "kicker": "XÃ¡c thá»±c"
+    },
+    "fields": {
+      "email": "Email",
+      "password": "Máº­t kháº©u",
+      "newPassword": "Máº­t kháº©u má»›i",
+      "fullName": "Há» vÃ  tÃªn",
+      "phone": "Sá»‘ Ä‘iá»‡n thoáº¡i",
+      "otpCode": "MÃ£ OTP"
+    },
+    "placeholders": {
+      "email": "name@example.com",
+      "password": "Nháº­p máº­t kháº©u",
+      "passwordMin": "Tá»‘i thiá»ƒu 8 kÃ½ tá»±",
+      "fullName": "Nguyá»…n VÄƒn A",
+      "phone": "+84 123 456 789"
+    },
+    "errors": {
+      "emailInvalid": "Email khÃ´ng há»£p lá»‡.",
+      "passwordRequired": "Máº­t kháº©u lÃ  báº¯t buá»™c.",
+      "passwordMin": "Máº­t kháº©u pháº£i cÃ³ Ã­t nháº¥t 8 kÃ½ tá»±.",
+      "fullNameRequired": "Há» vÃ  tÃªn lÃ  báº¯t buá»™c.",
+      "otpRequired": "MÃ£ OTP lÃ  báº¯t buá»™c."
+    },
+    "signIn": "ÄÄƒng nháº­p",
+    "signOut": "ÄÄƒng xuáº¥t",
+    "forgotPassword": "QuÃªn máº­t kháº©u",
+    "backToLogin": "Quay láº¡i Ä‘Äƒng nháº­p",
+    "login": {
+      "aside": {
+        "kicker": "Truy cáº­p TingBox",
+        "title": "ChÃ o má»«ng quay láº¡i khÃ´ng gian váº­n hÃ nh.",
+        "subtitle": "ÄÄƒng nháº­p Ä‘á»ƒ quáº£n lÃ½ khÃ¡ch hÃ ng, kho chuyáº¿n, realtime vÃ  quy trÃ¬nh admin.",
+        "points": {
+          "roles": "PhÃ¢n quyá»n admin vÃ  user rÃµ rÃ ng theo route.",
+          "trips": "Trips, providers vÃ  locations luÃ´n Ä‘á»“ng bá»™ backend.",
+          "customers": "Há»“ sÆ¡ khÃ¡ch hÃ ng vÃ  giáº¥y tá» sáºµn sÃ ng sau Ä‘Äƒng nháº­p."
+        }
+      },
+      "demo": {
+        "admin": "TÃ i khoáº£n admin demo",
+        "user": "TÃ i khoáº£n user demo"
+      },
+      "subtitle": "DÃ¹ng tÃ i khoáº£n seed hoáº·c tÃ i khoáº£n Ä‘Ã£ kÃ­ch hoáº¡t Ä‘á»ƒ tiáº¿p tá»¥c.",
+      "signingIn": "Äang Ä‘Äƒng nháº­p...",
+      "success": "ÄÄƒng nháº­p thÃ nh cÃ´ng.",
+      "error": "KhÃ´ng thá»ƒ Ä‘Äƒng nháº­p."
+    },
+    "register": {
+      "kicker": "ÄÄƒng kÃ½",
+      "title": "Táº¡o tÃ i khoáº£n TingBox",
+      "subtitle": "Sá»­ dá»¥ng email há»£p lá»‡ vÃ  máº­t kháº©u tá»‘i thiá»ƒu 8 kÃ½ tá»±.",
+      "createAccount": "Táº¡o tÃ i khoáº£n",
+      "creating": "Äang táº¡o tÃ i khoáº£n...",
+      "phoneHint": "TÃ¹y chá»n, nhÆ°ng há»¯u Ã­ch cho cÃ¡c luá»“ng liÃªn há»‡ sau nÃ y.",
+      "otpDebug": "OTP mÃ´i trÆ°á»ng local:",
+      "error": "ÄÄƒng kÃ½ tháº¥t báº¡i.",
+      "aside": {
+        "kicker": "KhÃ´ng gian má»›i",
+        "title": "Táº¡o tÃ i khoáº£n TingBox Ä‘á»ƒ vÃ o luá»“ng váº­n hÃ nh nhanh hÆ¡n.",
+        "subtitle": "Luá»“ng Ä‘Äƒng kÃ½ váº«n dÃ¹ng OTP backend, UI chá»‰ Ä‘Æ°á»£c lÃ m rÃµ vÃ  dá»… dÃ¹ng hÆ¡n.",
+        "points": {
+          "account": "Táº¡o tÃ i khoáº£n trÆ°á»›c khi truy cáº­p há»“ sÆ¡ khÃ¡ch hÃ ng.",
+          "otp": "MÃ´i trÆ°á»ng local váº«n tráº£ OTP Ä‘á»ƒ test nhanh.",
+          "admin": "PhÃ¢n quyá»n admin váº«n Ä‘Æ°á»£c báº£o vá»‡ sau Ä‘Äƒng kÃ½."
+        }
+      }
+    },
+    "activate": {
+      "kicker": "XÃ¡c minh",
+      "title": "KÃ­ch hoáº¡t tÃ i khoáº£n",
+      "subtitle": "Nháº­p email Ä‘Ã£ Ä‘Äƒng kÃ½ vÃ  mÃ£ OTP Ä‘á»ƒ kÃ­ch hoáº¡t.",
+      "action": "KÃ­ch hoáº¡t tÃ i khoáº£n",
+      "activating": "Äang kÃ­ch hoáº¡t...",
+      "goToLogin": "Äi Ä‘áº¿n Ä‘Äƒng nháº­p",
+      "success": "KÃ­ch hoáº¡t tÃ i khoáº£n thÃ nh cÃ´ng.",
+      "error": "KÃ­ch hoáº¡t tháº¥t báº¡i.",
+      "aside": {
+        "kicker": "KÃ­ch hoáº¡t OTP",
+        "title": "KÃ­ch hoáº¡t tÃ i khoáº£n trÆ°á»›c khi vÃ o há»‡ thá»‘ng.",
+        "subtitle": "Giá»¯ nguyÃªn flow backend hiá»‡n táº¡i nhÆ°ng trÃ¬nh bÃ y trá»±c quan hÆ¡n.",
+        "points": {
+          "otp": "ÄÄƒng kÃ½ local tráº£ OTP Ä‘á»ƒ kiá»ƒm thá»­ nhanh.",
+          "login": "Sau kÃ­ch hoáº¡t cÃ³ thá»ƒ Ä‘Äƒng nháº­p ngay."
+        }
+      }
+    },
+    "recovery": {
+      "aside": {
+        "kicker": "KhÃ´i phá»¥c tÃ i khoáº£n",
+        "title": "Äáº·t láº¡i thÃ´ng tin truy cáº­p nhanh vÃ  rÃµ rÃ ng.",
+        "subtitle": "YÃªu cáº§u OTP trÆ°á»›c, sau Ä‘Ã³ hoÃ n táº¥t form Ä‘áº·t láº¡i máº­t kháº©u.",
+        "points": {
+          "protected": "Äá»•i máº­t kháº©u luÃ´n Ä‘Æ°á»£c báº£o vá»‡ bá»Ÿi email + OTP.",
+          "signin": "HoÃ n táº¥t xong cÃ³ thá»ƒ Ä‘Äƒng nháº­p láº¡i ngay."
+        }
+      },
+      "request": {
+        "kicker": "QuÃªn máº­t kháº©u",
+        "title": "YÃªu cáº§u OTP",
+        "send": "Gá»­i OTP",
+        "sending": "Äang gá»­i OTP...",
+        "debugOtp": "OTP mÃ´i trÆ°á»ng local:",
+        "error": "KhÃ´ng thá»ƒ gá»­i OTP."
+      },
+      "reset": {
+        "kicker": "Äáº·t láº¡i máº­t kháº©u",
+        "title": "HoÃ n táº¥t Ä‘áº·t láº¡i",
+        "action": "Äáº·t láº¡i máº­t kháº©u",
+        "resetting": "Äang Ä‘áº·t láº¡i...",
+        "success": "Äáº·t láº¡i máº­t kháº©u thÃ nh cÃ´ng.",
+        "error": "KhÃ´ng thá»ƒ Ä‘áº·t láº¡i máº­t kháº©u."
+      }
+    }
+  },
+  "account": {
+    "meta": {
+      "kicker": "MÃ´-Ä‘un tÃ i khoáº£n",
+      "title": "ThÃ´ng tin tÃ i khoáº£n"
+    },
+    "summary": {
+      "loggedInAs": "Äang Ä‘Äƒng nháº­p vá»›i"
+    },
+    "profile": {
+      "fields": {
+        "fullName": "Há» vÃ  tÃªn",
+        "phone": "Sá»‘ Ä‘iá»‡n thoáº¡i",
+        "email": "Email",
+        "status": "Tráº¡ng thÃ¡i"
+      },
+      "errors": {
+        "fullNameRequired": "Há» vÃ  tÃªn lÃ  báº¯t buá»™c."
+      },
+      "actions": {
+        "save": "LÆ°u há»“ sÆ¡"
+      }
+    },
+    "security": {
+      "kicker": "Báº£o máº­t",
+      "title": "Äá»•i máº­t kháº©u",
+      "fields": {
+        "currentPassword": "Máº­t kháº©u hiá»‡n táº¡i",
+        "newPassword": "Máº­t kháº©u má»›i"
+      },
+      "errors": {
+        "newPasswordMin": "Máº­t kháº©u má»›i pháº£i cÃ³ Ã­t nháº¥t 8 kÃ½ tá»±."
+      },
+      "actions": {
+        "changePassword": "Äá»•i máº­t kháº©u",
+        "updating": "Äang cáº­p nháº­t..."
+      }
+    },
+    "feedback": {
+      "loadError": "KhÃ´ng táº£i Ä‘Æ°á»£c thÃ´ng tin tÃ i khoáº£n.",
+      "profileUpdated": "Cáº­p nháº­t há»“ sÆ¡ thÃ nh cÃ´ng.",
+      "profileUpdateError": "KhÃ´ng thá»ƒ cáº­p nháº­t há»“ sÆ¡.",
+      "passwordChanged": "Äá»•i máº­t kháº©u thÃ nh cÃ´ng.",
+      "passwordChangeError": "KhÃ´ng thá»ƒ Ä‘á»•i máº­t kháº©u.",
+      "callAdminSent": "Da gui yeu cau den {{count}} admin.",
+      "callAdminError": "Khong the gui yeu cau den admin."
+    },
+    "callAdmin": {
+      "kicker": "Ho tro",
+      "title": "Goi admin",
+      "subtitle": "Gui yeu cau ho tro den admin qua realtime va email.",
+      "fields": {
+        "subject": "Chu de",
+        "message": "Noi dung"
+      },
+      "errors": {
+        "subjectMin": "Chu de toi thieu 5 ky tu.",
+        "messageMin": "Noi dung toi thieu 10 ky tu."
+      },
+      "actions": {
+        "send": "Gui yeu cau",
+        "sending": "Dang gui..."
+      }
+    }
+  },
+  "support": {
+    "meta": {
+      "kicker": "Há»— trá»£",
+      "title": "Gá»i admin trá»±c tiáº¿p",
+      "subtitle": "DÃ¹ng mÃ n hÃ¬nh riÃªng nÃ y Ä‘á»ƒ gá»­i yÃªu cáº§u nhanh vÃ  rÃµ rÃ ng hÆ¡n."
+    },
+    "fields": {
+      "subject": "Chá»§ Ä‘á»",
+      "message": "Ná»™i dung"
+    },
+    "errors": {
+      "subjectMin": "Chá»§ Ä‘á» tá»‘i thiá»ƒu 5 kÃ½ tá»±.",
+      "messageMin": "Ná»™i dung tá»‘i thiá»ƒu 10 kÃ½ tá»±."
+    },
+    "actions": {
+      "send": "Gá»­i yÃªu cáº§u",
+      "sending": "Äang gá»­i..."
+    },
+    "hints": {
+      "delivery": "YÃªu cáº§u sáº½ gá»­i Ä‘áº¿n toÃ n bá»™ admin Ä‘ang hoáº¡t Ä‘á»™ng.",
+      "realtime": "Admin nháº­n realtime á»Ÿ mÃ n hÃ¬nh admin inbox.",
+      "scope": "DÃ¹ng kÃªnh nÃ y cho há»— trá»£ tÃ i khoáº£n vÃ  há»‡ thá»‘ng."
+    },
+    "feedback": {
+      "sent": "ÄÃ£ gá»­i yÃªu cáº§u Ä‘áº¿n {{count}} admin.",
+      "error": "KhÃ´ng thá»ƒ gá»­i yÃªu cáº§u Ä‘áº¿n admin.",
+      "realtimeError": "Khong ket noi duoc kenh support realtime."
+    },
+    "realtime": {
+      "connected": "Realtime da ket noi",
+      "connecting": "Dang ket noi realtime"
+    },
+    "conversation": {
+      "kicker": "Hoi thoai realtime",
+      "title": "Nhat ky trao doi",
+      "fromAdmin": "Admin",
+      "fromYou": "Ban",
+      "empty": {
+        "title": "Chua co hoi thoai nao.",
+        "subtitle": "Hay gui yeu cau truoc, phan hoi tu admin se hien thi tai day."
+      }
+    },
+    "voice": {
+      "kicker": "Voice Call",
+      "title": "Kenh goi thoai truc tiep",
+      "subtitle": "Trao doi voi admin bang am thanh ngay tren trinh duyet.",
+      "incoming": {
+        "title": "Cuoc goi den"
+      },
+      "actions": {
+        "callAdmin": "Goi voice admin",
+        "accept": "Nhan cuoc goi",
+        "reject": "Tu choi"
+      }
+    }
+  },
+  "admin": {
+    "meta": {
+      "kicker": "MÃ´-Ä‘un Admin",
+      "title": "Quáº£n trá»‹ há»‡ thá»‘ng"
+    },
+    "actions": {
+      "syncing": "Äang Ä‘á»“ng bá»™...",
+      "reload": "Táº£i láº¡i dá»¯ liá»‡u"
+    },
+    "role": {
+      "fields": {
+        "code": "MÃ£ role",
+        "name": "TÃªn role",
+        "description": "MÃ´ táº£",
+        "permissionCodes": "Quyá»n truy cáº­p"
+      },
+      "actions": {
+        "create": "Táº¡o role",
+        "update": "Cáº­p nháº­t role"
+      },
+      "table": {
+        "role": "Vai trÃ²",
+        "permissions": "Quyá»n",
+        "noPermissions": "ChÆ°a cÃ³ quyá»n nÃ o."
+      },
+      "confirmDeleteTitle": "XÃ³a role",
+      "confirmDeleteMessage": "Role sáº½ bá»‹ xÃ³a khá»i há»‡ thá»‘ng. HÃ£y Ä‘áº£m báº£o role khÃ´ng cÃ²n Ä‘Æ°á»£c gÃ¡n.",
+      "confirmDeleteAction": "XÃ³a role"
+    },
+    "assignment": {
+      "fields": {
+        "user": "NgÆ°á»i dÃ¹ng",
+        "roles": "Vai trÃ²"
+      },
+      "placeholder": {
+        "selectUser": "Chá»n ngÆ°á»i dÃ¹ng"
+      },
+      "actions": {
+        "assign": "GÃ¡n role cho user"
+      },
+      "errors": {
+        "userRequired": "HÃ£y chá»n user Ä‘á»ƒ gÃ¡n role."
+      }
+    },
+    "provider": {
+      "kicker": "NhÃ  cung cáº¥p",
+      "title": "Danh báº¡ provider",
+      "fields": {
+        "name": "TÃªn",
+        "taxCode": "MÃ£ sá»‘ thuáº¿",
+        "status": "Tráº¡ng thÃ¡i",
+        "phone": "Sá»‘ Ä‘iá»‡n thoáº¡i",
+        "email": "Email",
+        "address": "Äá»‹a chá»‰"
+      },
+      "actions": {
+        "create": "Táº¡o provider",
+        "update": "Cáº­p nháº­t provider"
+      },
+      "table": {
+        "provider": "Provider",
+        "endpoints": "Endpoint",
+        "noEndpoints": "ChÆ°a cÃ³ endpoint"
+      },
+      "empty": "ChÆ°a cÃ³ provider nÃ o.",
+      "confirmDeleteTitle": "XÃ³a provider",
+      "confirmDeleteMessage": "Báº£n ghi provider sáº½ bá»‹ xÃ³a khá»i há»‡ thá»‘ng.",
+      "confirmDeleteAction": "XÃ³a provider"
+    },
+    "endpoint": {
+      "fields": {
+        "provider": "Provider",
+        "endpointType": "Loáº¡i endpoint",
+        "baseUrl": "Base URL",
+        "status": "Tráº¡ng thÃ¡i",
+        "authConfig": "Cáº¥u hÃ¬nh auth"
+      },
+      "placeholder": {
+        "selectProvider": "Chá»n provider"
+      },
+      "actions": {
+        "add": "ThÃªm endpoint",
+        "update": "Cáº­p nháº­t endpoint"
+      },
+      "errors": {
+        "providerRequired": "HÃ£y chá»n provider trÆ°á»›c khi thÃªm endpoint."
+      },
+      "confirmDeleteTitle": "XÃ³a endpoint provider",
+      "confirmDeleteMessage": "Endpoint tÃ­ch há»£p sáº½ bá»‹ xÃ³a khá»i provider Ä‘Ã£ chá»n.",
+      "confirmDeleteAction": "XÃ³a endpoint"
+    },
+    "location": {
+      "kicker": "Äiá»ƒm Ä‘i/Ä‘áº¿n",
+      "title": "Danh má»¥c location",
+      "fields": {
+        "name": "TÃªn",
+        "type": "Loáº¡i",
+        "status": "Tráº¡ng thÃ¡i",
+        "country": "Quá»‘c gia",
+        "city": "ThÃ nh phá»‘"
+      },
+      "actions": {
+        "create": "Táº¡o location",
+        "update": "Cáº­p nháº­t location"
+      },
+      "table": {
+        "location": "Location",
+        "codes": "MÃ£",
+        "noCodes": "ChÆ°a cÃ³ mÃ£"
+      },
+      "empty": "ChÆ°a cÃ³ location nÃ o.",
+      "confirmDeleteTitle": "XÃ³a location",
+      "confirmDeleteMessage": "Location sáº½ bá»‹ xÃ³a khá»i danh má»¥c.",
+      "confirmDeleteAction": "XÃ³a location"
+    },
+    "locationCode": {
+      "fields": {
+        "location": "Location",
+        "codeType": "Loáº¡i mÃ£",
+        "codeValue": "GiÃ¡ trá»‹ mÃ£"
+      },
+      "placeholder": {
+        "selectLocation": "Chá»n location"
+      },
+      "actions": {
+        "add": "ThÃªm mÃ£",
+        "update": "Cáº­p nháº­t mÃ£"
+      },
+      "errors": {
+        "locationRequired": "HÃ£y chá»n location trÆ°á»›c khi thÃªm mÃ£."
+      },
+      "confirmDeleteTitle": "XÃ³a mÃ£ location",
+      "confirmDeleteMessage": "MÃ£ Ã¡nh xáº¡ cá»§a location sáº½ bá»‹ xÃ³a.",
+      "confirmDeleteAction": "XÃ³a mÃ£"
+    },
+    "trip": {
+      "kicker": "Chuyáº¿n Ä‘i",
+      "title": "Kho chuyáº¿n",
+      "fields": {
+        "provider": "Provider",
+        "tripType": "Loáº¡i chuyáº¿n",
+        "status": "Tráº¡ng thÃ¡i",
+        "price": "GiÃ¡",
+        "from": "Äiá»ƒm Ä‘i",
+        "to": "Äiá»ƒm Ä‘áº¿n",
+        "departure": "Thá»i gian khá»Ÿi hÃ nh",
+        "arrival": "Thá»i gian Ä‘áº¿n"
+      },
+      "placeholder": {
+        "selectProvider": "Chá»n provider",
+        "selectOrigin": "Chá»n Ä‘iá»ƒm Ä‘i",
+        "selectDestination": "Chá»n Ä‘iá»ƒm Ä‘áº¿n"
+      },
+      "actions": {
+        "create": "Táº¡o trip",
+        "update": "Cáº­p nháº­t trip"
+      },
+      "table": {
+        "route": "Tuyáº¿n",
+        "provider": "Provider",
+        "departure": "Khá»Ÿi hÃ nh",
+        "status": "Tráº¡ng thÃ¡i"
+      },
+      "errors": {
+        "requiredFields": "HÃ£y Ä‘iá»n Ä‘áº§y Ä‘á»§ provider, Ä‘iá»ƒm Ä‘i/Ä‘áº¿n vÃ  thá»i gian há»£p lá»‡."
+      },
+      "empty": "ChÆ°a cÃ³ trip nÃ o.",
+      "confirmDeleteTitle": "XÃ³a trip",
+      "confirmDeleteMessage": "Trip sáº½ bá»‹ xÃ³a khá»i kho dá»¯ liá»‡u vÃ  realtime feed.",
+      "confirmDeleteAction": "XÃ³a trip"
+    },
+    "feedback": {
+      "loadError": "KhÃ´ng táº£i Ä‘Æ°á»£c dá»¯ liá»‡u admin.",
+      "roleCreated": "Táº¡o role thÃ nh cÃ´ng.",
+      "roleUpdated": "Cáº­p nháº­t role thÃ nh cÃ´ng.",
+      "roleSaveError": "KhÃ´ng thá»ƒ lÆ°u role.",
+      "roleDeleted": "ÄÃ£ xÃ³a role.",
+      "roleDeleteError": "KhÃ´ng thá»ƒ xÃ³a role.",
+      "rolesAssigned": "ÄÃ£ gÃ¡n role cho user.",
+      "rolesAssignError": "KhÃ´ng thá»ƒ gÃ¡n role cho user.",
+      "providerCreated": "Táº¡o provider thÃ nh cÃ´ng.",
+      "providerUpdated": "Cáº­p nháº­t provider thÃ nh cÃ´ng.",
+      "providerSaveError": "KhÃ´ng thá»ƒ lÆ°u provider.",
+      "providerDeleted": "ÄÃ£ xÃ³a provider.",
+      "providerDeleteError": "KhÃ´ng thá»ƒ xÃ³a provider.",
+      "endpointCreated": "ÄÃ£ thÃªm endpoint cho provider.",
+      "endpointUpdated": "ÄÃ£ cáº­p nháº­t endpoint.",
+      "endpointCreateError": "KhÃ´ng thá»ƒ thÃªm endpoint.",
+      "endpointDeleted": "ÄÃ£ xÃ³a endpoint.",
+      "endpointDeleteError": "KhÃ´ng thá»ƒ xÃ³a endpoint.",
+      "locationCreated": "Táº¡o location thÃ nh cÃ´ng.",
+      "locationUpdated": "Cáº­p nháº­t location thÃ nh cÃ´ng.",
+      "locationSaveError": "KhÃ´ng thá»ƒ lÆ°u location.",
+      "locationDeleted": "ÄÃ£ xÃ³a location.",
+      "locationDeleteError": "KhÃ´ng thá»ƒ xÃ³a location.",
+      "locationCodeCreated": "ÄÃ£ thÃªm code cho location.",
+      "locationCodeUpdated": "ÄÃ£ cáº­p nháº­t code location.",
+      "locationCodeCreateError": "KhÃ´ng thá»ƒ thÃªm code.",
+      "locationCodeDeleted": "ÄÃ£ xÃ³a code location.",
+      "locationCodeDeleteError": "KhÃ´ng thá»ƒ xÃ³a code location.",
+      "tripCreated": "Táº¡o trip thÃ nh cÃ´ng.",
+      "tripUpdated": "Cáº­p nháº­t trip thÃ nh cÃ´ng.",
+      "tripSaveError": "KhÃ´ng thá»ƒ lÆ°u trip.",
+      "tripDeleted": "ÄÃ£ xÃ³a trip.",
+      "tripDeleteError": "KhÃ´ng thá»ƒ xÃ³a trip."
+    },
+    "adminCall": {
+      "kicker": "Yeu cau user",
+      "title": "Luong user goi admin",
+      "actions": {
+        "reload": "Tai lai inbox",
+        "reply": "Phan hoi"
+      },
+      "realtime": {
+        "connected": "Realtime da ket noi",
+        "connecting": "Dang ket noi realtime"
+      },
+      "table": {
+        "time": "Thoi gian",
+        "caller": "Nguoi gui",
+        "subject": "Chu de",
+        "message": "Noi dung",
+        "actions": "Thao tac"
+      },
+      "empty": {
+        "title": "Chua co yeu cau nao.",
+        "subtitle": "Yeu cau moi cua user se hien thi tai day."
+      },
+      "feedback": {
+        "loadError": "Khong tai duoc inbox user call admin.",
+        "realtimeError": "Kenh realtime dang gap loi.",
+        "replySent": "Da gui phan hoi cho user.",
+        "replyError": "Khong gui duoc phan hoi cho user."
+      },
+      "reply": {
+        "kicker": "Phan hoi",
+        "title": "Tra loi nguoi gui",
+        "fields": {
+          "message": "Noi dung phan hoi"
+        },
+        "errors": {
+          "messageMin": "Noi dung phan hoi toi thieu 5 ky tu."
+        },
+        "actions": {
+          "send": "Gui phan hoi",
+          "sending": "Dang gui phan hoi..."
+        }
+      }
+    },
+    "voice": {
+      "incoming": {
+        "kicker": "Cuoc goi den",
+        "title": "User dang goi den"
+      },
+      "active": {
+        "kicker": "Phien voice"
+      },
+      "actions": {
+        "call": "Goi voice",
+        "accept": "Nhan cuoc goi",
+        "reject": "Tu choi"
+      }
+    }
+  },
+  "customer": {
+    "meta": {
+      "kicker": "MÃ´-Ä‘un Customer",
+      "title": "Há»“ sÆ¡ khÃ¡ch hÃ ng"
+    },
+    "owner": "Chá»§ sá»Ÿ há»¯u",
+    "fields": {
+      "ownerUserId": "User ID chá»§ sá»Ÿ há»¯u",
+      "ownerUserIdPlaceholder": "TÃ¹y chá»n cho há»“ sÆ¡ táº¡o bá»Ÿi admin",
+      "dob": "NgÃ y sinh",
+      "gender": "Giá»›i tÃ­nh",
+      "address": "Äá»‹a chá»‰"
+    },
+    "actions": {
+      "createProfile": "Táº¡o há»“ sÆ¡",
+      "updateProfile": "Cáº­p nháº­t há»“ sÆ¡"
+    },
+    "empty": {
+      "noCustomer": "ChÆ°a cÃ³ customer nÃ o.",
+      "noCustomerHint": "Báº¡n cÃ³ thá»ƒ táº¡o customer má»›i báº±ng form phÃ­a trÃªn."
+    },
+    "contact": {
+      "kicker": "LiÃªn há»‡",
+      "title": "Danh báº¡ liÃªn há»‡",
+      "fields": {
+        "type": "Loáº¡i",
+        "value": "GiÃ¡ trá»‹",
+        "primary": "LiÃªn há»‡ chÃ­nh"
+      },
+      "actions": {
+        "add": "ThÃªm contact",
+        "update": "Cáº­p nháº­t contact"
+      },
+      "primary": "ChÃ­nh",
+      "empty": "ChÆ°a cÃ³ contact.",
+      "confirmDeleteTitle": "XÃ³a contact",
+      "confirmDeleteMessage": "Contact sáº½ bá»‹ xÃ³a khá»i há»“ sÆ¡ khÃ¡ch hÃ ng Ä‘ang chá»n.",
+      "confirmDeleteAction": "XÃ³a contact"
+    },
+    "document": {
+      "kicker": "Giáº¥y tá»",
+      "title": "Giáº¥y tá» tÃ¹y thÃ¢n",
+      "fields": {
+        "type": "Loáº¡i giáº¥y tá»",
+        "number": "Sá»‘ giáº¥y tá»",
+        "issueDate": "NgÃ y cáº¥p",
+        "issuePlace": "NÆ¡i cáº¥p",
+        "expiryDate": "NgÃ y háº¿t háº¡n",
+        "imageUrl": "áº¢nh URL"
+      },
+      "actions": {
+        "add": "ThÃªm giáº¥y tá»",
+        "update": "Cáº­p nháº­t giáº¥y tá»",
+        "verify": "XÃ¡c minh"
+      },
+      "table": {
+        "type": "Loáº¡i",
+        "number": "Sá»‘",
+        "expiry": "Háº¿t háº¡n",
+        "status": "Tráº¡ng thÃ¡i"
+      },
+      "empty": "ChÆ°a cÃ³ giáº¥y tá» nÃ o.",
+      "confirmDeleteTitle": "XÃ³a giáº¥y tá»",
+      "confirmDeleteMessage": "Giáº¥y tá» nÃ y sáº½ bá»‹ xÃ³a vÄ©nh viá»…n khá»i há»“ sÆ¡ khÃ¡ch hÃ ng.",
+      "confirmDeleteAction": "XÃ³a giáº¥y tá»"
+    },
+    "passenger": {
+      "kicker": "HÃ nh khÃ¡ch",
+      "title": "Há»“ sÆ¡ hÃ nh khÃ¡ch",
+      "fields": {
+        "fullName": "Há» vÃ  tÃªn",
+        "dob": "NgÃ y sinh",
+        "gender": "Giá»›i tÃ­nh",
+        "note": "Ghi chÃº"
+      },
+      "actions": {
+        "add": "ThÃªm passenger",
+        "update": "Cáº­p nháº­t passenger"
+      },
+      "empty": "ChÆ°a cÃ³ há»“ sÆ¡ passenger.",
+      "confirmDeleteTitle": "XÃ³a há»“ sÆ¡ passenger",
+      "confirmDeleteMessage": "Há»“ sÆ¡ passenger sáº½ bá»‹ xÃ³a khá»i tÃ i khoáº£n customer.",
+      "confirmDeleteAction": "XÃ³a passenger"
+    },
+    "activity": {
+      "kicker": "Nháº­t kÃ½ hoáº¡t Ä‘á»™ng",
+      "title": "Lá»‹ch sá»­ thao tÃ¡c",
+      "subtitle": "Dá»¯ liá»‡u Ä‘Æ°á»£c táº£i trá»±c tiáº¿p tá»« API activity theo customer hiá»‡n táº¡i.",
+      "filters": {
+        "action": "Lá»c theo hÃ nh Ä‘á»™ng",
+        "actionPlaceholder": "VÃ­ dá»¥: UPDATED, VERIFIED...",
+        "fromDate": "Tá»« ngÃ y",
+        "toDate": "Äáº¿n ngÃ y",
+        "clear": "XÃ³a bá»™ lá»c",
+        "resultCount": "{{count}} báº£n ghi",
+        "invalidDateRange": "NgÃ y báº¯t Ä‘áº§u khÃ´ng Ä‘Æ°á»£c lá»›n hÆ¡n ngÃ y káº¿t thÃºc."
+      },
+      "table": {
+        "action": "HÃ nh Ä‘á»™ng",
+        "actor": "NgÆ°á»i thá»±c hiá»‡n",
+        "ip": "IP",
+        "device": "Thiáº¿t bá»‹",
+        "time": "Thá»i gian"
+      },
+      "errors": {
+        "load": "KhÃ´ng táº£i Ä‘Æ°á»£c lá»‹ch sá»­ thao tÃ¡c customer."
+      },
+      "empty": {
+        "title": "ChÆ°a cÃ³ lá»‹ch sá»­ thao tÃ¡c.",
+        "subtitle": "Khi há»“ sÆ¡ thay Ä‘á»•i, cÃ¡c sá»± kiá»‡n sáº½ xuáº¥t hiá»‡n táº¡i Ä‘Ã¢y.",
+        "filteredTitle": "KhÃ´ng cÃ³ dá»¯ liá»‡u theo bá»™ lá»c.",
+        "filteredSubtitle": "Thá»­ thay Ä‘á»•i Ä‘iá»u kiá»‡n lá»c Ä‘á»ƒ xem thÃªm báº£n ghi."
+      }
+    },
+    "feedback": {
+      "listError": "KhÃ´ng táº£i Ä‘Æ°á»£c danh sÃ¡ch customer.",
+      "detailError": "KhÃ´ng táº£i Ä‘Æ°á»£c chi tiáº¿t customer.",
+      "profileSaved": "ÄÃ£ lÆ°u há»“ sÆ¡ customer thÃ nh cÃ´ng.",
+      "profileSaveError": "KhÃ´ng thá»ƒ lÆ°u há»“ sÆ¡ customer.",
+      "contactAdded": "ThÃªm contact thÃ nh cÃ´ng.",
+      "contactUpdated": "Cáº­p nháº­t contact thÃ nh cÃ´ng.",
+      "contactDeleted": "ÄÃ£ xÃ³a contact.",
+      "documentAdded": "ThÃªm giáº¥y tá» thÃ nh cÃ´ng.",
+      "documentUpdated": "Cáº­p nháº­t giáº¥y tá» thÃ nh cÃ´ng.",
+      "documentVerified": "ÄÃ£ xÃ¡c minh giáº¥y tá».",
+      "documentDeleted": "ÄÃ£ xÃ³a giáº¥y tá».",
+      "passengerAdded": "ThÃªm passenger thÃ nh cÃ´ng.",
+      "passengerUpdated": "Cáº­p nháº­t passenger thÃ nh cÃ´ng.",
+      "passengerDeleted": "ÄÃ£ xÃ³a passenger.",
+      "updateError": "KhÃ´ng thá»ƒ cáº­p nháº­t dá»¯ liá»‡u customer."
+    }
+  },
+  "home": {
+    "hero": {
+      "kicker": "Live Workspace",
+      "title": "Frontend Ä‘Ã£ káº¿t ná»‘i backend, khÃ´ng cÃ²n mÃ n hÃ¬nh placeholder.",
+      "subtitle": "Dashboard nÃ y Ä‘ang Ä‘á»c dá»¯ liá»‡u thá»±c tá»« backend: health check, providers, locations vÃ  trip inventory.",
+      "actions": {
+        "viewTrips": "Xem chuyáº¿n Ä‘i",
+        "createAccount": "Táº¡o tÃ i khoáº£n",
+        "openAccount": "Má»Ÿ tÃ i khoáº£n",
+        "syncing": "Äang Ä‘á»“ng bá»™..."
+      }
+    },
+    "snapshot": {
+      "title": "Tá»•ng quan workspace",
+      "backend": "Backend",
+      "admin": "Admin local",
+      "user": "User local",
+      "loggedInAs": "Äang Ä‘Äƒng nháº­p vá»›i",
+      "guest": "Báº¡n Ä‘ang á»Ÿ cháº¿ Ä‘á»™ khÃ¡ch. Váº«n cÃ³ thá»ƒ xem trips, providers vÃ  locations cÃ´ng khai.",
+      "healthReady": "Backend sáºµn sÃ ng",
+      "healthCheck": "Cáº§n kiá»ƒm tra backend"
+    },
+    "metrics": {
+      "health": "Sá»©c khá»e",
+      "healthSubtitle": "Tráº¡ng thÃ¡i actuator health tá»« backend.",
+      "trips": "Trips",
+      "tripsSubtitle": "Tá»•ng sá»‘ chuyáº¿n hiá»‡n cÃ³ trong kho.",
+      "providers": "Providers",
+      "providersSubtitle": "ÄÆ¡n vá»‹ váº­n chuyá»ƒn Ä‘ang Ä‘Æ°á»£c quáº£n lÃ½.",
+      "locations": "Locations",
+      "locationsSubtitle": "Äiá»ƒm Ä‘i vÃ  Ä‘iá»ƒm Ä‘áº¿n Ä‘ang sáºµn sÃ ng."
+    },
+    "tripFeed": {
+      "kicker": "Trip feed",
+      "title": "Chuyáº¿n sáº¯p khá»Ÿi hÃ nh",
+      "loading": "Äang táº£i danh sÃ¡ch chuyáº¿n...",
+      "actions": {
+        "open": "Má»Ÿ trang trips"
+      },
+      "table": {
+        "route": "Tuyáº¿n",
+        "provider": "Provider",
+        "departure": "Khá»Ÿi hÃ nh",
+        "price": "GiÃ¡",
+        "status": "Tráº¡ng thÃ¡i"
+      },
+      "empty": {
+        "title": "ChÆ°a cÃ³ trip nÃ o.",
+        "subtitle": "HÃ£y táº¡o thÃªm trip á»Ÿ trang Admin hoáº·c kiá»ƒm tra dá»¯ liá»‡u seed backend."
+      }
+    },
+    "providers": {
+      "kicker": "Providers",
+      "title": "NhÃ  cung cáº¥p",
+      "endpointCount": "{{count}} endpoint(s)",
+      "actions": {
+        "manage": "Quáº£n lÃ½"
+      },
+      "empty": {
+        "title": "ChÆ°a cÃ³ provider nÃ o.",
+        "subtitle": "Backend Ä‘ang tráº£ vá» danh sÃ¡ch rá»—ng."
+      }
+    },
+    "locations": {
+      "kicker": "Locations",
+      "title": "Äiá»ƒm di chuyá»ƒn",
+      "actions": {
+        "update": "Cáº­p nháº­t"
+      },
+      "empty": {
+        "title": "ChÆ°a cÃ³ location nÃ o.",
+        "subtitle": "HÃ£y táº¡o thÃªm location á»Ÿ trang Admin."
+      }
+    },
+    "errors": {
+      "load": "KhÃ´ng táº£i Ä‘Æ°á»£c dá»¯ liá»‡u dashboard."
+    }
+  },
+  "trip": {
+    "meta": {
+      "kicker": "MÃ´-Ä‘un Trip",
+      "title": "Tra cá»©u chuyáº¿n Ä‘i",
+      "subtitle": "TÃ¬m chuyáº¿n theo Ä‘iá»ƒm Ä‘i, Ä‘iá»ƒm Ä‘áº¿n, ngÃ y vÃ  loáº¡i chuyáº¿n."
+    },
+    "metrics": {
+      "inventory": "Kho chuyáº¿n",
+      "inventorySubtitle": "Tá»•ng sá»‘ chuyáº¿n Ä‘ang hiá»ƒn thá»‹ tá»« inventory backend.",
+      "realtime": "Realtime feed",
+      "live": "Live",
+      "retry": "Retry",
+      "realtimeConnected": "Káº¿t ná»‘i SSE á»•n Ä‘á»‹nh vÃ  tá»± Ä‘á»™ng cáº­p nháº­t khi inventory thay Ä‘á»•i.",
+      "realtimeRetry": "Äang thá»­ káº¿t ná»‘i láº¡i realtime feed tá»« backend.",
+      "filters": "Bá»™ lá»c",
+      "on": "Báº­t",
+      "off": "Táº¯t",
+      "filtered": "Äang hiá»ƒn thá»‹ danh sÃ¡ch theo bá»™ lá»c hiá»‡n táº¡i.",
+      "unfiltered": "Äang hiá»ƒn thá»‹ toÃ n bá»™ inventory khÃ´ng cÃ³ bá»™ lá»c.",
+      "events": "Sá»± kiá»‡n",
+      "eventsSubtitle": "Sá»‘ lÆ°á»£ng sá»± kiá»‡n realtime gáº§n Ä‘Ã¢y."
+    },
+    "actions": {
+      "clearFilters": "XÃ³a bá»™ lá»c",
+      "search": "TÃ¬m chuyáº¿n",
+      "searching": "Äang tÃ¬m..."
+    },
+    "search": {
+      "from": "Tá»«",
+      "to": "Äáº¿n",
+      "date": "NgÃ y",
+      "type": "Loáº¡i chuyáº¿n"
+    },
+    "results": {
+      "kicker": "Káº¿t quáº£ tÃ¬m kiáº¿m",
+      "title": "Danh sÃ¡ch chuyáº¿n",
+      "count": "{{count}} káº¿t quáº£",
+      "table": {
+        "provider": "Provider",
+        "route": "Tuyáº¿n",
+        "departure": "Khá»Ÿi hÃ nh",
+        "arrival": "Äáº¿n nÆ¡i",
+        "price": "GiÃ¡",
+        "status": "Tráº¡ng thÃ¡i"
+      },
+      "empty": {
+        "title": "KhÃ´ng cÃ³ trip phÃ¹ há»£p.",
+        "subtitle": "Thá»­ Ä‘á»•i bá»™ lá»c hoáº·c kiá»ƒm tra dá»¯ liá»‡u seed backend."
+      }
+    },
+    "realtime": {
+      "kicker": "Realtime",
+      "title": "Live trip feed",
+      "connected": "SSE Ä‘Ã£ káº¿t ná»‘i",
+      "reconnecting": "Äang káº¿t ná»‘i láº¡i",
+      "empty": {
+        "title": "ChÆ°a cÃ³ event realtime.",
+        "subtitle": "Khi trip Ä‘Æ°á»£c táº¡o, sá»­a hoáº·c xÃ³a bÃªn admin, dÃ²ng nÃ y sáº½ cáº­p nháº­t."
+      }
+    },
+    "booking": {
+      "kicker": "\u0110\u1eb7t tour",
+      "title": "\u0110\u1eb7t v\u00e0 theo d\u00f5i tour \u0111\u00e3 \u0111\u1eb7t",
+      "subtitle": "Ch\u1ecdn tour trong danh s\u00e1ch b\u00ean d\u01b0\u1edbi. Tour \u0111\u00e3 \u0111\u1eb7t s\u1ebd hi\u1ec3n th\u1ecb \u1edf m\u1ee5c T\u00e0i kho\u1ea3n v\u00e0 \u1edf b\u1ea3ng ph\u00eda d\u01b0\u1edbi.",
+      "count": "{{count}} tour \u0111\u00e3 \u0111\u1eb7t",
+      "actions": {
+        "openAccount": "Xem tour \u0111\u00e3 \u0111\u1eb7t",
+        "column": "\u0110\u1eb7t tour",
+        "book": "\u0110\u1eb7t tour",
+        "booked": "\u0110\u00e3 \u0111\u1eb7t",
+        "cancel": "Hu\u1ef7 \u0111\u1eb7t"
+      },
+      "booked": {
+        "kicker": "Tour \u0111\u00e3 \u0111\u1eb7t",
+        "title": "Danh s\u00e1ch tour \u0111\u00e3 \u0111\u1eb7t",
+        "subtitle": "Xem l\u1ea1i c\u00e1c tour \u0111\u00e3 \u0111\u1eb7t v\u00e0 hu\u1ef7 khi c\u1ea7n.",
+        "table": {
+          "route": "Tuy\u1ebfn",
+          "provider": "Nh\u00e0 cung c\u1ea5p",
+          "departure": "Kh\u1edfi h\u00e0nh",
+          "price": "Gi\u00e1",
+          "status": "Tr\u1ea1ng th\u00e1i",
+          "bookedAt": "\u0110\u1eb7t l\u00fac",
+          "actions": "Thao t\u00e1c"
+        },
+        "empty": {
+          "title": "B\u1ea1n ch\u01b0a \u0111\u1eb7t tour n\u00e0o.",
+          "subtitle": "H\u00e3y b\u1ea5m \"\u0110\u1eb7t tour\" trong danh s\u00e1ch chuy\u1ebfn \u0111i."
+        }
+      },
+      "feedback": {
+        "created": "\u0110\u1eb7t tour th\u00e0nh c\u00f4ng.",
+        "duplicate": "Tour n\u00e0y b\u1ea1n \u0111\u00e3 \u0111\u1eb7t tr\u01b0\u1edbc \u0111\u00f3.",
+        "cancelError": "Kh\u00f4ng t\u00ecm th\u1ea5y tour \u0111\u00e3 \u0111\u1eb7t.",
+        "cancelled": "\u0110\u00e3 hu\u1ef7 tour \u0111\u00e3 \u0111\u1eb7t."
+      }
+    },
+    "errors": {
+      "load": "KhÃ´ng táº£i Ä‘Æ°á»£c danh sÃ¡ch trip.",
+      "search": "KhÃ´ng tÃ¬m Ä‘Æ°á»£c chuyáº¿n theo Ä‘iá»u kiá»‡n hiá»‡n táº¡i."
+    }
+  },
+  "permission_group": {
+    "user": "NgÆ°á»i dÃ¹ng",
+    "customer": "KhÃ¡ch hÃ ng",
+    "provider": "NhÃ  cung cáº¥p",
+    "location": "Äá»‹a Ä‘iá»ƒm",
+    "trip": "Chuyáº¿n Ä‘i",
+    "role": "Vai trÃ²",
+    "audit": "Kiá»ƒm toÃ¡n",
+    "other": "KhÃ¡c"
+  },
+  "enum": {
+    "role": {
+      "role_admin": "Quáº£n trá»‹ viÃªn",
+      "role_user": "NgÆ°á»i dÃ¹ng",
+      "role_support": "Há»— trá»£"
+    },
+    "permission": {
+      "user_profile_read": "Xem há»“ sÆ¡ ngÆ°á»i dÃ¹ng",
+      "user_profile_update": "Cáº­p nháº­t há»“ sÆ¡ ngÆ°á»i dÃ¹ng",
+      "customer_manage": "Quáº£n lÃ½ khÃ¡ch hÃ ng",
+      "customer_activity_read": "Xem hoáº¡t Ä‘á»™ng khÃ¡ch hÃ ng",
+      "provider_manage": "Quáº£n lÃ½ nhÃ  cung cáº¥p",
+      "location_manage": "Quáº£n lÃ½ Ä‘á»‹a Ä‘iá»ƒm",
+      "trip_read": "Xem chuyáº¿n Ä‘i",
+      "trip_manage": "Quáº£n lÃ½ chuyáº¿n Ä‘i",
+      "role_manage": "Quáº£n lÃ½ vai trÃ²",
+      "audit_read": "Xem nháº­t kÃ½ kiá»ƒm toÃ¡n"
+    },
+    "status": {
+      "active": "Äang hoáº¡t Ä‘á»™ng",
+      "inactive": "Ngá»«ng hoáº¡t Ä‘á»™ng",
+      "suspended": "Táº¡m khÃ³a",
+      "scheduled": "ÄÃ£ lÃªn lá»‹ch",
+      "delayed": "Bá»‹ trá»…",
+      "completed": "HoÃ n táº¥t",
+      "cancelled": "ÄÃ£ há»§y",
+      "pending": "Chá» xá»­ lÃ½",
+      "verified": "ÄÃ£ xÃ¡c minh",
+      "rejected": "Bá»‹ tá»« chá»‘i",
+      "up": "UP",
+      "down": "DOWN",
+      "checking": "Äang kiá»ƒm tra"
+    },
+    "trip_type": {
+      "one_way": "Má»™t chiá»u",
+      "round_trip": "Khá»© há»“i",
+      "multi_city": "Nhiá»u cháº·ng"
+    },
+    "location_type": {
+      "airport": "SÃ¢n bay",
+      "city": "ThÃ nh phá»‘",
+      "station": "NhÃ  ga",
+      "bus_station": "Báº¿n xe",
+      "port": "Cáº£ng"
+    },
+    "endpoint_type": {
+      "search_api": "API tÃ¬m kiáº¿m",
+      "booking_api": "API Ä‘áº·t chá»—",
+      "ticketing_api": "API xuáº¥t vÃ©",
+      "cancel_api": "API há»§y"
+    },
+    "doc_type": {
+      "passport": "Há»™ chiáº¿u",
+      "id_card": "CCCD/CMND",
+      "driver_license": "Giáº¥y phÃ©p lÃ¡i xe",
+      "visa": "Visa"
+    },
+    "gender": {
+      "male": "Nam",
+      "female": "Ná»¯",
+      "other": "KhÃ¡c"
+    },
+    "activity": {
+      "created": "Táº¡o má»›i",
+      "updated": "Cáº­p nháº­t",
+      "deleted": "XÃ³a",
+      "verified": "XÃ¡c minh",
+      "connected": "Káº¿t ná»‘i"
+    }
+  },
+  "voice": {
+    "phase": {
+      "idle": "San sang",
+      "requesting-media": "Dang xin quyen micro",
+      "ringing": "Dang do chuong",
+      "incoming": "Cuoc goi den",
+      "connecting": "Dang ket noi",
+      "in-call": "Dang trong cuoc goi",
+      "ended": "Da ket thuc",
+      "error": "Loi cuoc goi"
+    },
+    "actions": {
+      "mute": "Tat mic",
+      "unmute": "Bat mic",
+      "hangup": "Ket thuc cuoc goi"
+    }
+  }
+}

@@ -1,0 +1,1001 @@
+{
+  "common": {
+    "loading": "Loading...",
+    "saving": "Saving...",
+    "reload": "Reload",
+    "select": "Select",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "edit": "Edit",
+    "delete": "Delete",
+    "yes": "Yes",
+    "no": "No",
+    "system": "System",
+    "notAvailable": "N/A"
+  },
+  "nav": {
+    "overview": "Overview",
+    "trips": "Trips",
+    "customers": "Customers",
+    "account": "Account",
+    "support": "Call Admin",
+    "admin": "Admin",
+    "login": "Login"
+  },
+  "app": {
+    "brand": {
+      "subtitle": "Travel operations OS"
+    },
+    "nav": {
+      "toggle": "Toggle navigation"
+    },
+    "sidebar": {
+      "workspace": "Workspace",
+      "statusActive": "Workspace active",
+      "statusGuest": "Guest mode",
+      "cardTitle": "One place for trips, customers, and operations.",
+      "cardDescription": "Clearer hierarchy, stronger readability, faster scanning.",
+      "expand": "Expand sidebar",
+      "collapse": "Collapse sidebar"
+    },
+    "header": {
+      "apiDocs": "API Docs"
+    },
+    "theme": {
+      "switchLight": "Switch to light",
+      "switchDark": "Switch to dark",
+      "switchLightMode": "Switch to light mode",
+      "switchDarkMode": "Switch to dark mode"
+    },
+    "page": {
+      "home": {
+        "kicker": "Command Center",
+        "title": "Overview dashboard",
+        "description": "A clearer summary of platform health, providers, locations, and trip activity."
+      },
+      "trip": {
+        "kicker": "Inventory Search",
+        "title": "Trip explorer",
+        "description": "Search departures, track realtime changes, and monitor operations."
+      },
+      "customer": {
+        "kicker": "Customer Workspace",
+        "title": "Customer records",
+        "description": "Review profiles, documents, passengers, and activity history."
+      },
+      "account": {
+        "kicker": "Personal Settings",
+        "title": "Account center",
+        "description": "Update profile, security settings, and session details."
+      },
+      "support": {
+        "kicker": "Support Channel",
+        "title": "Call admin",
+        "description": "Send direct support requests to admins from a dedicated screen."
+      },
+      "admin": {
+        "kicker": "Operations Control",
+        "title": "Admin workspace",
+        "description": "Manage roles, providers, locations, and trip inventory in one place."
+      }
+    },
+    "user": {
+      "guestName": "Guest",
+      "guestTitle": "Guest Workspace",
+      "guestSubtitle": "Public access enabled",
+      "accountSettings": "Account settings",
+      "callAdmin": "Call admin",
+      "adminConsole": "Admin console"
+    }
+  },
+  "auth": {
+    "common": {
+      "kicker": "Authentication"
+    },
+    "fields": {
+      "email": "Email",
+      "password": "Password",
+      "newPassword": "New password",
+      "fullName": "Full name",
+      "phone": "Phone",
+      "otpCode": "OTP code"
+    },
+    "placeholders": {
+      "email": "name@example.com",
+      "password": "Enter password",
+      "passwordMin": "At least 8 characters",
+      "fullName": "John Doe",
+      "phone": "+1 234 567 890"
+    },
+    "errors": {
+      "emailInvalid": "Enter a valid email address.",
+      "passwordRequired": "Password is required.",
+      "passwordMin": "Password must be at least 8 characters.",
+      "fullNameRequired": "Full name is required.",
+      "otpRequired": "OTP code is required."
+    },
+    "signIn": "Sign in",
+    "signOut": "Sign out",
+    "forgotPassword": "Forgot password",
+    "backToLogin": "Back to login",
+    "login": {
+      "aside": {
+        "kicker": "TingBox access",
+        "title": "Welcome back to a cleaner operations workspace.",
+        "subtitle": "Sign in to manage customers, trip inventory, realtime updates, and admin workflows.",
+        "points": {
+          "roles": "Admin and user roles are clearly separated by route access.",
+          "trips": "Trips, providers, and locations stay connected to live backend data.",
+          "customers": "Customer records and documents stay available after sign-in."
+        }
+      },
+      "demo": {
+        "admin": "Admin demo",
+        "user": "User demo"
+      },
+      "subtitle": "Use a seeded account or your activated user to continue.",
+      "signingIn": "Signing in...",
+      "success": "Signed in successfully.",
+      "error": "Unable to sign in."
+    },
+    "register": {
+      "kicker": "Registration",
+      "title": "Create a TingBox account",
+      "subtitle": "Use a valid email and a password with at least 8 characters.",
+      "createAccount": "Create account",
+      "creating": "Creating account...",
+      "phoneHint": "Optional, but useful for future contact flows.",
+      "otpDebug": "OTP for local development:",
+      "error": "Registration failed.",
+      "aside": {
+        "kicker": "New workspace",
+        "title": "Create your TingBox account and enter the operations flow fast.",
+        "subtitle": "Registration still uses backend OTP flow; UI is cleaner and clearer.",
+        "points": {
+          "account": "Create an account before opening customer records.",
+          "otp": "Local development still exposes OTP for quick testing.",
+          "admin": "Admin role assignment remains protected after registration."
+        }
+      }
+    },
+    "activate": {
+      "kicker": "Verification",
+      "title": "Activate your account",
+      "subtitle": "Enter your registration email and OTP code.",
+      "action": "Activate account",
+      "activating": "Activating...",
+      "goToLogin": "Go to login",
+      "success": "Account activated. You can sign in now.",
+      "error": "Activation failed.",
+      "aside": {
+        "kicker": "OTP activation",
+        "title": "Activate your account before entering the workspace.",
+        "subtitle": "Keeps existing backend flow while improving UX clarity.",
+        "points": {
+          "otp": "Registration returns OTP in local development for quick testing.",
+          "login": "After activation you can sign in immediately."
+        }
+      }
+    },
+    "recovery": {
+      "aside": {
+        "kicker": "Recovery flow",
+        "title": "Reset credentials without breaking your workspace flow.",
+        "subtitle": "Request OTP first, then complete the reset form.",
+        "points": {
+          "protected": "Password reset remains protected by email + OTP.",
+          "signin": "After reset, sign in immediately with the new password."
+        }
+      },
+      "request": {
+        "kicker": "Forgot Password",
+        "title": "Request reset OTP",
+        "send": "Send OTP",
+        "sending": "Sending OTP...",
+        "debugOtp": "OTP for local development:",
+        "error": "Unable to request OTP."
+      },
+      "reset": {
+        "kicker": "Reset Password",
+        "title": "Complete reset",
+        "action": "Reset password",
+        "resetting": "Resetting...",
+        "success": "Password reset complete.",
+        "error": "Unable to reset password."
+      }
+    }
+  },
+  "account": {
+    "meta": {
+      "kicker": "Account Module",
+      "title": "Account details"
+    },
+    "summary": {
+      "loggedInAs": "Signed in as"
+    },
+    "profile": {
+      "fields": {
+        "fullName": "Full name",
+        "phone": "Phone",
+        "email": "Email",
+        "status": "Status"
+      },
+      "errors": {
+        "fullNameRequired": "Full name is required."
+      },
+      "actions": {
+        "save": "Save profile"
+      }
+    },
+    "security": {
+      "kicker": "Security",
+      "title": "Change password",
+      "fields": {
+        "currentPassword": "Current password",
+        "newPassword": "New password"
+      },
+      "errors": {
+        "newPasswordMin": "Password must be at least 8 characters."
+      },
+      "actions": {
+        "changePassword": "Change password",
+        "updating": "Updating..."
+      }
+    },
+    "callAdmin": {
+      "kicker": "Support",
+      "title": "Call admin",
+      "subtitle": "Send a support request to admins via realtime and email flow.",
+      "fields": {
+        "subject": "Subject",
+        "message": "Message"
+      },
+      "errors": {
+        "subjectMin": "Subject must be at least 5 characters.",
+        "messageMin": "Message must be at least 10 characters."
+      },
+      "actions": {
+        "send": "Send request",
+        "sending": "Sending request..."
+      }
+    },
+    "feedback": {
+      "loadError": "Unable to load account profile.",
+      "profileUpdated": "Profile updated successfully.",
+      "profileUpdateError": "Unable to update profile.",
+      "passwordChanged": "Password changed successfully.",
+      "passwordChangeError": "Unable to change password.",
+      "callAdminSent": "Request sent to {{count}} admin(s).",
+      "callAdminError": "Unable to send admin request."
+    }
+  },
+  "support": {
+    "meta": {
+      "kicker": "Support",
+      "title": "Call admin directly",
+      "subtitle": "Use this dedicated screen to send support requests clearly and quickly."
+    },
+    "voice": {
+      "kicker": "Voice Call",
+      "title": "Live voice channel",
+      "subtitle": "Talk directly with admin through browser audio.",
+      "incoming": {
+        "title": "Incoming voice call"
+      },
+      "actions": {
+        "callAdmin": "Voice call admin",
+        "accept": "Accept",
+        "reject": "Reject"
+      }
+    },
+    "fields": {
+      "subject": "Subject",
+      "message": "Message"
+    },
+    "errors": {
+      "subjectMin": "Subject must be at least 5 characters.",
+      "messageMin": "Message must be at least 10 characters."
+    },
+    "actions": {
+      "send": "Send request",
+      "sending": "Sending request..."
+    },
+    "realtime": {
+      "connected": "Realtime connected",
+      "connecting": "Realtime connecting"
+    },
+    "hints": {
+      "delivery": "Request is routed to all active admins.",
+      "realtime": "Admins receive realtime updates in admin inbox.",
+      "scope": "Use this channel for account and system support."
+    },
+    "conversation": {
+      "kicker": "Live Conversation",
+      "title": "Call timeline",
+      "fromAdmin": "Admin",
+      "fromYou": "You",
+      "empty": {
+        "title": "No conversation yet.",
+        "subtitle": "Send your request first. Admin replies will appear here in realtime."
+      }
+    },
+    "feedback": {
+      "sent": "Request sent to {{count}} admin(s).",
+      "error": "Unable to send request to admin.",
+      "realtimeError": "Unable to connect to the realtime support channel."
+    }
+  },
+  "admin": {
+    "meta": {
+      "kicker": "Admin Module",
+      "title": "System administration"
+    },
+    "actions": {
+      "syncing": "Syncing...",
+      "reload": "Reload data"
+    },
+    "voice": {
+      "incoming": {
+        "kicker": "Incoming Call",
+        "title": "User is calling"
+      },
+      "active": {
+        "kicker": "Voice Session"
+      },
+      "actions": {
+        "call": "Voice call",
+        "accept": "Accept",
+        "reject": "Reject"
+      }
+    },
+    "adminCall": {
+      "kicker": "User Inbox",
+      "title": "User call admin stream",
+      "actions": {
+        "reload": "Reload inbox",
+        "reply": "Reply"
+      },
+      "realtime": {
+        "connected": "Realtime connected",
+        "connecting": "Realtime connecting"
+      },
+      "table": {
+        "time": "Time",
+        "caller": "Caller",
+        "subject": "Subject",
+        "message": "Message",
+        "actions": "Actions"
+      },
+      "reply": {
+        "kicker": "Reply",
+        "title": "Reply to caller",
+        "fields": {
+          "message": "Reply message"
+        },
+        "errors": {
+          "messageMin": "Reply must be at least 5 characters."
+        },
+        "actions": {
+          "send": "Send reply",
+          "sending": "Sending reply..."
+        }
+      },
+      "empty": {
+        "title": "No user requests yet.",
+        "subtitle": "New user calls will appear here instantly."
+      },
+      "feedback": {
+        "loadError": "Unable to load admin call inbox.",
+        "realtimeError": "Realtime channel encountered an error.",
+        "replySent": "Reply sent to caller.",
+        "replyError": "Unable to send reply."
+      }
+    },
+    "role": {
+      "fields": {
+        "code": "Role code",
+        "name": "Role name",
+        "description": "Description",
+        "permissionCodes": "Permissions"
+      },
+      "actions": {
+        "create": "Create role",
+        "update": "Update role"
+      },
+      "table": {
+        "role": "Role",
+        "permissions": "Permissions",
+        "noPermissions": "No permissions."
+      },
+      "confirmDeleteTitle": "Delete role",
+      "confirmDeleteMessage": "This role will be removed from the system.",
+      "confirmDeleteAction": "Delete role"
+    },
+    "assignment": {
+      "fields": {
+        "user": "User",
+        "roles": "Roles"
+      },
+      "placeholder": {
+        "selectUser": "Select user"
+      },
+      "actions": {
+        "assign": "Assign roles"
+      },
+      "errors": {
+        "userRequired": "Please select a user."
+      }
+    },
+    "provider": {
+      "kicker": "Providers",
+      "title": "Provider registry",
+      "fields": {
+        "name": "Name",
+        "taxCode": "Tax code",
+        "status": "Status",
+        "phone": "Phone",
+        "email": "Email",
+        "address": "Address"
+      },
+      "actions": {
+        "create": "Create provider",
+        "update": "Update provider"
+      },
+      "table": {
+        "provider": "Provider",
+        "endpoints": "Endpoints",
+        "noEndpoints": "No endpoints"
+      },
+      "empty": "No providers found.",
+      "confirmDeleteTitle": "Delete provider",
+      "confirmDeleteMessage": "This provider record will be deleted.",
+      "confirmDeleteAction": "Delete provider"
+    },
+    "endpoint": {
+      "fields": {
+        "provider": "Provider",
+        "endpointType": "Endpoint type",
+        "baseUrl": "Base URL",
+        "status": "Status",
+        "authConfig": "Auth config"
+      },
+      "placeholder": {
+        "selectProvider": "Select provider"
+      },
+      "actions": {
+        "add": "Add endpoint",
+        "update": "Update endpoint"
+      },
+      "errors": {
+        "providerRequired": "Please select a provider first."
+      },
+      "confirmDeleteTitle": "Delete provider endpoint",
+      "confirmDeleteMessage": "This endpoint integration will be removed.",
+      "confirmDeleteAction": "Delete endpoint"
+    },
+    "location": {
+      "kicker": "Locations",
+      "title": "Location catalog",
+      "fields": {
+        "name": "Name",
+        "type": "Type",
+        "status": "Status",
+        "country": "Country",
+        "city": "City"
+      },
+      "actions": {
+        "create": "Create location",
+        "update": "Update location"
+      },
+      "table": {
+        "location": "Location",
+        "codes": "Codes",
+        "noCodes": "No codes"
+      },
+      "empty": "No locations found.",
+      "confirmDeleteTitle": "Delete location",
+      "confirmDeleteMessage": "This location will be removed.",
+      "confirmDeleteAction": "Delete location"
+    },
+    "locationCode": {
+      "fields": {
+        "location": "Location",
+        "codeType": "Code type",
+        "codeValue": "Code value"
+      },
+      "placeholder": {
+        "selectLocation": "Select location"
+      },
+      "actions": {
+        "add": "Add code",
+        "update": "Update code"
+      },
+      "errors": {
+        "locationRequired": "Please select a location first."
+      },
+      "confirmDeleteTitle": "Delete location code",
+      "confirmDeleteMessage": "This location code mapping will be removed.",
+      "confirmDeleteAction": "Delete code"
+    },
+    "trip": {
+      "kicker": "Trips",
+      "title": "Trip inventory",
+      "fields": {
+        "provider": "Provider",
+        "tripType": "Trip type",
+        "status": "Status",
+        "price": "Price",
+        "from": "From location",
+        "to": "To location",
+        "departure": "Departure time",
+        "arrival": "Arrival time"
+      },
+      "placeholder": {
+        "selectProvider": "Select provider",
+        "selectOrigin": "Select origin",
+        "selectDestination": "Select destination"
+      },
+      "actions": {
+        "create": "Create trip",
+        "update": "Update trip"
+      },
+      "table": {
+        "route": "Route",
+        "provider": "Provider",
+        "departure": "Departure",
+        "status": "Status"
+      },
+      "errors": {
+        "requiredFields": "Please fill provider, route and valid date-time fields."
+      },
+      "empty": "No trips found.",
+      "confirmDeleteTitle": "Delete trip",
+      "confirmDeleteMessage": "This trip will be removed from inventory and realtime feed.",
+      "confirmDeleteAction": "Delete trip"
+    },
+    "feedback": {
+      "loadError": "Unable to load admin data.",
+      "roleCreated": "Role created successfully.",
+      "roleUpdated": "Role updated successfully.",
+      "roleSaveError": "Unable to save role.",
+      "roleDeleted": "Role deleted.",
+      "roleDeleteError": "Unable to delete role.",
+      "rolesAssigned": "Roles assigned.",
+      "rolesAssignError": "Unable to assign roles.",
+      "providerCreated": "Provider created successfully.",
+      "providerUpdated": "Provider updated successfully.",
+      "providerSaveError": "Unable to save provider.",
+      "providerDeleted": "Provider deleted.",
+      "providerDeleteError": "Unable to delete provider.",
+      "endpointCreated": "Endpoint added.",
+      "endpointUpdated": "Endpoint updated.",
+      "endpointCreateError": "Unable to add endpoint.",
+      "endpointDeleted": "Endpoint deleted.",
+      "endpointDeleteError": "Unable to delete endpoint.",
+      "locationCreated": "Location created successfully.",
+      "locationUpdated": "Location updated successfully.",
+      "locationSaveError": "Unable to save location.",
+      "locationDeleted": "Location deleted.",
+      "locationDeleteError": "Unable to delete location.",
+      "locationCodeCreated": "Location code added.",
+      "locationCodeUpdated": "Location code updated.",
+      "locationCodeCreateError": "Unable to add location code.",
+      "locationCodeDeleted": "Location code deleted.",
+      "locationCodeDeleteError": "Unable to delete location code.",
+      "tripCreated": "Trip created successfully.",
+      "tripUpdated": "Trip updated successfully.",
+      "tripSaveError": "Unable to save trip.",
+      "tripDeleted": "Trip deleted.",
+      "tripDeleteError": "Unable to delete trip."
+    }
+  },
+  "customer": {
+    "meta": {
+      "kicker": "Customer Module",
+      "title": "Customer profile"
+    },
+    "owner": "Owner",
+    "fields": {
+      "ownerUserId": "Owner user id",
+      "ownerUserIdPlaceholder": "Optional for admin-created profiles",
+      "dob": "Date of birth",
+      "gender": "Gender",
+      "address": "Address"
+    },
+    "actions": {
+      "createProfile": "Create profile",
+      "updateProfile": "Update profile"
+    },
+    "empty": {
+      "noCustomer": "No customers found.",
+      "noCustomerHint": "You can create a new customer profile with the form above."
+    },
+    "contact": {
+      "kicker": "Contacts",
+      "title": "Contact list",
+      "fields": {
+        "type": "Type",
+        "value": "Value",
+        "primary": "Primary"
+      },
+      "actions": {
+        "add": "Add contact",
+        "update": "Update contact"
+      },
+      "primary": "Primary",
+      "empty": "No contacts.",
+      "confirmDeleteTitle": "Delete contact",
+      "confirmDeleteMessage": "This contact will be removed from the customer profile.",
+      "confirmDeleteAction": "Delete contact"
+    },
+    "document": {
+      "kicker": "Documents",
+      "title": "Identity documents",
+      "fields": {
+        "type": "Document type",
+        "number": "Document number",
+        "issueDate": "Issue date",
+        "issuePlace": "Issue place",
+        "expiryDate": "Expiry date",
+        "imageUrl": "Image URL"
+      },
+      "actions": {
+        "add": "Add document",
+        "update": "Update document",
+        "verify": "Verify"
+      },
+      "table": {
+        "type": "Type",
+        "number": "Number",
+        "expiry": "Expiry",
+        "status": "Status"
+      },
+      "empty": "No documents.",
+      "confirmDeleteTitle": "Delete document",
+      "confirmDeleteMessage": "This document will be permanently removed.",
+      "confirmDeleteAction": "Delete document"
+    },
+    "passenger": {
+      "kicker": "Passengers",
+      "title": "Passenger profiles",
+      "fields": {
+        "fullName": "Full name",
+        "dob": "Date of birth",
+        "gender": "Gender",
+        "note": "Note"
+      },
+      "actions": {
+        "add": "Add passenger",
+        "update": "Update passenger"
+      },
+      "empty": "No passenger profiles.",
+      "confirmDeleteTitle": "Delete passenger profile",
+      "confirmDeleteMessage": "This passenger profile will be removed.",
+      "confirmDeleteAction": "Delete passenger"
+    },
+    "activity": {
+      "kicker": "Activity Log",
+      "title": "Customer activities",
+      "subtitle": "Data is loaded directly from customer activity API.",
+      "filters": {
+        "action": "Filter by action",
+        "actionPlaceholder": "Example: UPDATED, VERIFIED...",
+        "fromDate": "From date",
+        "toDate": "To date",
+        "clear": "Clear filters",
+        "resultCount": "{{count}} record(s)",
+        "invalidDateRange": "From date must be before or equal to to date."
+      },
+      "table": {
+        "action": "Action",
+        "actor": "Actor",
+        "ip": "IP address",
+        "device": "Device",
+        "time": "Time"
+      },
+      "errors": {
+        "load": "Unable to load customer activities."
+      },
+      "empty": {
+        "title": "No activity history.",
+        "subtitle": "Events will appear here when profile data changes.",
+        "filteredTitle": "No records match current filters.",
+        "filteredSubtitle": "Try adjusting your filters."
+      }
+    },
+    "feedback": {
+      "listError": "Unable to load customer list.",
+      "detailError": "Unable to load customer details.",
+      "profileSaved": "Customer profile saved successfully.",
+      "profileSaveError": "Unable to save customer profile.",
+      "contactAdded": "Contact added successfully.",
+      "contactUpdated": "Contact updated successfully.",
+      "contactDeleted": "Contact deleted.",
+      "documentAdded": "Document added successfully.",
+      "documentUpdated": "Document updated successfully.",
+      "documentVerified": "Document verified.",
+      "documentDeleted": "Document deleted.",
+      "passengerAdded": "Passenger added successfully.",
+      "passengerUpdated": "Passenger updated successfully.",
+      "passengerDeleted": "Passenger deleted.",
+      "updateError": "Unable to update customer data."
+    }
+  },
+  "home": {
+    "hero": {
+      "kicker": "Live Workspace",
+      "title": "Frontend is connected to backend data.",
+      "subtitle": "This dashboard reads real Spring Boot backend data: health, providers, locations, and trips.",
+      "actions": {
+        "viewTrips": "View trips",
+        "createAccount": "Create account",
+        "openAccount": "Open account",
+        "syncing": "Syncing..."
+      }
+    },
+    "snapshot": {
+      "title": "Workspace snapshot",
+      "backend": "Backend",
+      "admin": "Local admin",
+      "user": "Local user",
+      "loggedInAs": "Signed in as",
+      "guest": "Guest mode is active. Trips, providers, and locations are still visible.",
+      "healthReady": "Backend is ready",
+      "healthCheck": "Backend needs attention"
+    },
+    "metrics": {
+      "health": "Health",
+      "healthSubtitle": "Backend actuator health status.",
+      "trips": "Trips",
+      "tripsSubtitle": "Total number of trips in inventory.",
+      "providers": "Providers",
+      "providersSubtitle": "Transport providers currently managed.",
+      "locations": "Locations",
+      "locationsSubtitle": "Origins and destinations ready for use."
+    },
+    "tripFeed": {
+      "kicker": "Trip Feed",
+      "title": "Upcoming departures",
+      "loading": "Loading trips...",
+      "actions": {
+        "open": "Open trips page"
+      },
+      "table": {
+        "route": "Route",
+        "provider": "Provider",
+        "departure": "Departure",
+        "price": "Price",
+        "status": "Status"
+      },
+      "empty": {
+        "title": "No trips found.",
+        "subtitle": "Create trips in Admin or verify backend seed data."
+      }
+    },
+    "providers": {
+      "kicker": "Providers",
+      "title": "Provider registry",
+      "endpointCount": "{{count}} endpoint(s)",
+      "actions": {
+        "manage": "Manage"
+      },
+      "empty": {
+        "title": "No providers found.",
+        "subtitle": "Backend currently returns an empty list."
+      }
+    },
+    "locations": {
+      "kicker": "Locations",
+      "title": "Travel points",
+      "actions": {
+        "update": "Update"
+      },
+      "empty": {
+        "title": "No locations found.",
+        "subtitle": "Create locations in the Admin page."
+      }
+    },
+    "errors": {
+      "load": "Unable to load dashboard data."
+    }
+  },
+  "trip": {
+    "meta": {
+      "kicker": "Trip Module",
+      "title": "Trip search",
+      "subtitle": "Find trips by origin, destination, date, and trip type."
+    },
+    "metrics": {
+      "inventory": "Inventory",
+      "inventorySubtitle": "Total trips currently loaded from backend inventory.",
+      "realtime": "Realtime feed",
+      "live": "Live",
+      "retry": "Retry",
+      "realtimeConnected": "SSE connection is stable and updates inventory automatically.",
+      "realtimeRetry": "Retrying realtime backend connection.",
+      "filters": "Filters",
+      "on": "On",
+      "off": "Off",
+      "filtered": "Showing trips based on current filters.",
+      "unfiltered": "Showing full inventory without filters.",
+      "events": "Events",
+      "eventsSubtitle": "Recent realtime event count."
+    },
+    "actions": {
+      "clearFilters": "Clear filters",
+      "search": "Search trips",
+      "searching": "Searching..."
+    },
+    "search": {
+      "from": "From",
+      "to": "To",
+      "date": "Date",
+      "type": "Trip type"
+    },
+    "results": {
+      "kicker": "Search Results",
+      "title": "Trip list",
+      "count": "{{count}} result(s)",
+      "table": {
+        "provider": "Provider",
+        "route": "Route",
+        "departure": "Departure",
+        "arrival": "Arrival",
+        "price": "Price",
+        "status": "Status"
+      },
+      "empty": {
+        "title": "No trips match current criteria.",
+        "subtitle": "Try different filters or check backend seed data."
+      }
+    },
+    "realtime": {
+      "kicker": "Realtime",
+      "title": "Live trip feed",
+      "connected": "SSE connected",
+      "reconnecting": "Reconnecting",
+      "empty": {
+        "title": "No realtime events.",
+        "subtitle": "Events will appear here when trips are created, updated, or removed."
+      }
+    },
+    "booking": {
+      "kicker": "Book Trip",
+      "title": "Book and track your trips",
+      "subtitle": "Choose a trip from the list below. Booked tours are available in Account and in the list below.",
+      "count": "{{count}} booked",
+      "actions": {
+        "openAccount": "View booked tours",
+        "column": "Booking",
+        "book": "Book now",
+        "booked": "Booked",
+        "cancel": "Cancel booking"
+      },
+      "booked": {
+        "kicker": "Booked Tours",
+        "title": "Your booked tours",
+        "subtitle": "Review tours you booked and cancel if needed.",
+        "table": {
+          "route": "Route",
+          "provider": "Provider",
+          "departure": "Departure",
+          "price": "Price",
+          "status": "Status",
+          "bookedAt": "Booked at",
+          "actions": "Actions"
+        },
+        "empty": {
+          "title": "You have not booked any tour yet.",
+          "subtitle": "Use the booking button in the trip list to add your first booking."
+        }
+      },
+      "feedback": {
+        "created": "Tour booked successfully.",
+        "duplicate": "This tour has already been booked.",
+        "cancelError": "Unable to find this booked tour.",
+        "cancelled": "Booked tour cancelled."
+      }
+    },
+    "errors": {
+      "load": "Unable to load trips.",
+      "search": "Unable to find trips with current filters."
+    }
+  },
+  "voice": {
+    "phase": {
+      "idle": "Idle",
+      "requesting-media": "Requesting microphone",
+      "ringing": "Ringing",
+      "incoming": "Incoming call",
+      "connecting": "Connecting",
+      "in-call": "In call",
+      "ended": "Call ended",
+      "error": "Call error"
+    },
+    "actions": {
+      "mute": "Mute",
+      "unmute": "Unmute",
+      "hangup": "Hang up"
+    }
+  },
+  "permission_group": {
+    "user": "User",
+    "customer": "Customer",
+    "provider": "Provider",
+    "location": "Location",
+    "trip": "Trip",
+    "role": "Role",
+    "audit": "Audit",
+    "other": "Other"
+  },
+  "enum": {
+    "role": {
+      "role_admin": "Administrator",
+      "role_user": "User",
+      "role_support": "Support"
+    },
+    "permission": {
+      "user_profile_read": "Read user profile",
+      "user_profile_update": "Update user profile",
+      "customer_manage": "Manage customers",
+      "customer_activity_read": "Read customer activity",
+      "provider_manage": "Manage providers",
+      "location_manage": "Manage locations",
+      "trip_read": "Read trips",
+      "trip_manage": "Manage trips",
+      "role_manage": "Manage roles",
+      "audit_read": "Read audit logs"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive",
+      "suspended": "Suspended",
+      "scheduled": "Scheduled",
+      "delayed": "Delayed",
+      "completed": "Completed",
+      "cancelled": "Cancelled",
+      "pending": "Pending",
+      "verified": "Verified",
+      "rejected": "Rejected",
+      "up": "UP",
+      "down": "DOWN",
+      "checking": "Checking"
+    },
+    "trip_type": {
+      "one_way": "One-way",
+      "round_trip": "Round-trip",
+      "multi_city": "Multi-city"
+    },
+    "location_type": {
+      "airport": "Airport",
+      "city": "City",
+      "station": "Station",
+      "bus_station": "Bus station",
+      "port": "Port"
+    },
+    "endpoint_type": {
+      "search_api": "Search API",
+      "booking_api": "Booking API",
+      "ticketing_api": "Ticketing API",
+      "cancel_api": "Cancel API"
+    },
+    "doc_type": {
+      "passport": "Passport",
+      "id_card": "ID card",
+      "driver_license": "Driver license",
+      "visa": "Visa"
+    },
+    "gender": {
+      "male": "Male",
+      "female": "Female",
+      "other": "Other"
+    },
+    "activity": {
+      "created": "Created",
+      "updated": "Updated",
+      "deleted": "Deleted",
+      "verified": "Verified",
+      "connected": "Connected"
+    }
+  }
+}

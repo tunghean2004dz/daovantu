@@ -1,0 +1,17 @@
+:host {
+  display: block;
+}
+
+.activity-filter {
+  margin-bottom: 0.5rem;
+}
+
+.activity-table td:last-child {
+  white-space: nowrap;
+}
+
+.activity-table td:nth-child(2),
+.activity-table td:nth-child(3),
+.activity-table td:nth-child(4) {
+  color: var(--text-2);
+}
